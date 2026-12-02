@@ -1,0 +1,13 @@
+RCUBE ELITE WEBSITE — START HERE
+
+IMPORTANT: Do not open index.html from inside the ZIP preview.
+
+1. Right-click RCUBE_ELITE_Website_FIXED.zip and choose Extract All.
+2. Open the extracted folder named rcube-elite-website.
+3. Keep the assets folder next to index.html. Do not move index.html by itself.
+4. Double-click index.html to preview the website in Chrome.
+
+The assets folder contains the CSS stylesheet, JavaScript and SVG illustrations.
+If you upload the website to hosting, upload ALL files and folders while preserving this structure.
+
+Contact: rcubeelite@gmail.com | +91 93285 10981
